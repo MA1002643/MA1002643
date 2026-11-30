@@ -141,7 +141,7 @@
     <img alt="Muhammad Abdullah — Most Used Languages" height="192" src="https://github-readme-stats-chi-woad.vercel.app/api/top-langs?username=MA1002643&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&custom_title=Most%20Used%20Languages&bg_color=ffffff&title_color=ff652f&text_color=0C1A25&border_color=D0D7DE&hide_border=false&cache_seconds=7200" />
   </picture>
   <!-- LANG-TIME:START -->
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lang-time-dark.svg"><img src="./assets/lang-time-light.svg" alt="Daily coding time by language over the past 7 days — TypeScript 2 hrs 36 mins (38.1%), Markdown 1 hrs 49 mins (26.7%), JavaScript 1 hrs 11 mins (17.5%), CSS 39 mins (9.5%), Other 32 mins (8.0%), SQL 0 mins (0.2%). Total 6 hrs 49 mins. Updated 2026-11-29." width="460" height="192"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lang-time-dark.svg"><img src="./assets/lang-time-light.svg" alt="Daily coding time by language over the past 7 days — TypeScript 2 hrs 18 mins (34.9%), Markdown 1 hrs 56 mins (29.2%), JavaScript 1 hrs 10 mins (17.7%), CSS 39 mins (9.8%), Other 32 mins (8.2%), SQL 0 mins (0.2%). Total 6 hrs 37 mins. Updated 2026-11-30." width="460" height="192"></picture>
   <!-- LANG-TIME:END -->
 </div>
 
