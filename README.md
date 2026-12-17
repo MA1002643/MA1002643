@@ -141,7 +141,7 @@
     <img alt="Muhammad Abdullah — Most Used Languages" height="192" src="https://github-readme-stats-chi-woad.vercel.app/api/top-langs?username=MA1002643&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&custom_title=Most%20Used%20Languages&bg_color=ffffff&title_color=ff652f&text_color=0C1A25&border_color=D0D7DE&hide_border=false&cache_seconds=7200" />
   </picture>
   <!-- LANG-TIME:START -->
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lang-time-dark.svg"><img src="./assets/lang-time-light.svg" alt="Daily coding time by language over the past 7 days — Markdown 8 hrs 39 mins (31.5%), JavaScript 6 hrs 25 mins (23.4%), TypeScript 5 hrs 40 mins (20.6%), CSS 2 hrs 33 mins (9.3%), Other 1 hrs 26 mins (5.2%), HTML 1 hrs 25 mins (5.2%), JSON 48 mins (3.0%). Total 27 hrs 29 mins. Updated 2026-12-16." width="460" height="192"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lang-time-dark.svg"><img src="./assets/lang-time-light.svg" alt="Daily coding time by language over the past 7 days — Markdown 8 hrs 39 mins (32.1%), JavaScript 6 hrs 3 mins (22.5%), TypeScript 5 hrs 29 mins (20.3%), CSS 2 hrs 33 mins (9.5%), Other 1 hrs 29 mins (5.5%), HTML 1 hrs 25 mins (5.3%), JSON 48 mins (3.0%). Total 26 hrs 59 mins. Updated 2026-12-17." width="460" height="192"></picture>
   <!-- LANG-TIME:END -->
 </div>
 
